@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Hotel Solar</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Load Chart.js from CDN for generating the occupancy chart -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- Header with background image.  The inline style points to the
+       abstract image generated earlier.  You can replace this path
+       with any branded asset by updating the URL. -->
+  <header style="background-image: url('../89788bed-4424-4210-a63e-df8551962b79.png');">
+    <h1>Dashboard Inicial – Hotel Solar</h1>
+  </header>
+  <!-- Sidebar navigation -->
+  <nav class="sidebar">
+    <ul>
+      <li class="active">Dashboard</li>
+      <li>Check‑in</li>
+      <li>Check‑out</li>
+      <li>Reservas</li>
+      <li>Restaurante</li>
+      <li>Financeiro</li>
+      <li>Relatórios</li>
+    </ul>
+  </nav>
+  <!-- Main content -->
+  <main>
+    <!-- Summary cards -->
+    <div class="cards" id="summary-cards">
+      <!-- Cards will be populated via JavaScript -->
+    </div>
+    <!-- Chart and table section -->
+    <div class="content">
+      <div class="chart-container">
+        <h2>Ocupação nos últimos 7 dias</h2>
+        <canvas id="occupancyChart"></canvas>
+      </div>
+      <div class="table-container">
+        <h2>Próximos Check‑ins</h2>
+        <table id="checkins-table">
+          <thead>
+            <tr>
+              <th>Quarto</th>
+              <th>Hóspede</th>
+              <th>Entrada</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Rows will be populated via JavaScript -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
